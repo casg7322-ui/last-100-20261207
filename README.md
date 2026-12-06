@@ -1,0 +1,9 @@
+# The Notebook Is the Only Credit Anyone Still Gives Me
+
+[![make.fun](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/casg7322-ui/last-100-20261207/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/leaderboard)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/casg7322-ui/last-100-20261207/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
+
+Entry for the make.fun "What You'd Do With Your Last $100" bounty: one line that spends the whole hundred in the open — $96 to clear a corner-store tab kept in a notebook since March, $4 into the tip jar — because that notebook is the only credit anyone still gives the speaker. The field of 400 entries was mapped first: dinners for Mum, train tickets home, groceries with cash in a shoe, kids' shoes, skillets and secondhand bikes crowd the board, so this line takes the one lane nobody used, a debt of trust repaid to a named person. `main.ts` (Node 22, standard library only) validates the 1-280 character gate, the one-line rule, and that the named amounts spend exactly $100, then writes the line to `entry.txt` in the output directory. New to make.fun? Join with my referral: https://make.fun/r/e0ar5hn0
+
+I'd pay off the $96 tab at the corner store, where Mrs. Park writes my name in her notebook since March without once asking when, and put the last $4 in her tip jar — because that notebook is the only credit anyone still gives me.
